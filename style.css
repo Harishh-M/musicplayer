@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #121212;
+  color: #fff;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #1e1e1e;
+}
+
+.navbar nav a {
+  margin: 0 15px;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.navbar nav .active {
+  color: #1db954;
+  border-bottom: 2px solid #1db954;
+  padding-bottom: 5px;
+}
+
+/* Main */
+.container {
+  text-align: center;
+  padding: 50px 0;
+}
+
+.container h2 {
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.albums {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+.album {
+  width: 200px;
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+.album img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.album h3 {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.album p {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.active-album {
+  transform: scale(1.1);
+  opacity: 1;
+}
+
+/* Player */
+.player {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #1e1e1e;
+  padding: 15px 30px;
+}
+
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.bar {
+  flex: 1;
+  height: 4px;
+  background: #333;
+  border-radius: 10px;
+}
+
+.fill {
+  width: 20%;
+  height: 100%;
+  background: #1db954;
+  border-radius: 10px;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10px;
+  gap: 25px;
+}
+
+.controls i {
+  font-size: 18px;
+  color: #aaa;
+  cursor: pointer;
+}
+
+.controls .play {
+  font-size: 28px;
+  color: #1db954;
+}

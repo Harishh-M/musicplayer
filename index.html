@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Music Player UI</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="icon" href="icon.jpg"> 
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🎵 botify Music</div>
+    <nav>
+      <a class="active">Channels</a>
+      <a>Vibes</a>
+      <a>Recommendations</a>
+      <a>My Music</a>
+    </nav>
+    <i class="fa-solid fa-gear"></i>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <h2>Hit List</h2>
+
+    <div class="albums">
+      <div class="album">
+        <img src="album2.jpg">
+        <h3>arabic kuthu</h3>
+        <p>Anirudh Ravichander and Jonita Gandhi</p>
+      </div>
+
+      <div class="album active-album">
+        <img src="album1.jpg">
+        <h3>saami saami song</h3>
+        <p>Ananya Bhat</p>
+      </div>
+
+      <div class="album">
+        <img src="album3.jpg">
+        <h3>Thani Oruvan</h3>
+        <p>hip hop tamizha</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Audio Player -->
+  <audio id="audio" src="path_to_your_audio_file.mp3"></audio>
+
+  <!-- Player -->
+  <footer class="player">
+    <div class="progress">
+      <span id="current-time">0:00</span>
+      <div class="bar">
+        <div class="fill"></div>
+      </div>
+      <span id="duration">3:03</span>
+    </div>
+
+    <div class="controls">
+      <i class="fa-solid fa-volume-high"></i>
+      <i class="fa-regular fa-heart"></i>
+      <i class="fa-solid fa-backward" id="prev-btn"></i>
+      <i class="fa-solid fa-play play" id="play-btn"></i>
+      <i class="fa-solid fa-forward" id="next-btn"></i>
+      <i class="fa-solid fa-circle-half-stroke"></i>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
